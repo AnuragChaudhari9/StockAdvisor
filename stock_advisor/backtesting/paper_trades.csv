@@ -1,0 +1,4 @@
+trade_id,ticker,recommendation_date,holding_days,decision,entry_price,final_score,ml_probability,opportunity_score,capital_allocated,status,exit_date,exit_price,actual_return,profit_loss,outcome
+2026-05-18-BHARTIARTL.NS-1,BHARTIARTL.NS,2026-05-18,1,Strong Candidate,1939.0,77.08,0.5,82.49,10000.0,open,,,,,
+2026-05-18-CIPLA.NS-1,CIPLA.NS,2026-05-18,1,Strong Candidate,1426.1,75.73,0.5,77.09,10000.0,open,,,,,
+2026-05-18-SUNPHARMA.NS-1,SUNPHARMA.NS,2026-05-18,1,Watchlist Candidate,1906.4,73.81,0.5,81.74,10000.0,open,,,,,

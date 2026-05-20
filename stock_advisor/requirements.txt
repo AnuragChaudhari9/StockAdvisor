@@ -1,0 +1,13 @@
+pandas
+numpy
+yfinance
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn
+plotly
+feedparser
+requests
+python-dotenv
+google-genai

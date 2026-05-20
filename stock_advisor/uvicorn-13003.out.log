@@ -1,0 +1,7 @@
+INFO:     127.0.0.1:58222 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64316 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50515 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50515 - "GET /api/paper-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50515 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62918 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62918 - "GET /api/paper-tests HTTP/1.1" 200 OK
